@@ -1,0 +1,2 @@
+ibm-watsonx-orchestrate==2.20.0
+pypdf
